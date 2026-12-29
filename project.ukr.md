@@ -3,22 +3,22 @@ True Path
 :::
 
 ::: card-image
-![Картка](https://raw.githubusercontent.com/opiumaniac/TP_ogsr/refs/heads/main/screenshots/1.jpg)
+![Картка](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/1.jpg)
 :::
 
 ::: cover
-![Обкладинка](https://raw.githubusercontent.com/opiumaniac/TP_ogsr/refs/heads/main/screenshots/1.jpg)
+![Обкладинка](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/1.jpg)
 :::
 
 ::: screenshots
-![Скриншот 1](https://raw.githubusercontent.com/opiumaniac/TP_ogsr/refs/heads/main/screenshots/1.jpg)
-![Скриншот 2](https://raw.githubusercontent.com/opiumaniac/TP_ogsr/refs/heads/main/screenshots/2.jpg)
-![Скриншот 3](https://raw.githubusercontent.com/opiumaniac/TP_ogsr/refs/heads/main/screenshots/4.jpg)
-![Скриншот 4](https://raw.githubusercontent.com/opiumaniac/TP_ogsr/refs/heads/main/screenshots/5.jpg)
+![Скриншот 1](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/1.jpg)
+![Скриншот 2](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/2.jpg)
+![Скриншот 3](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/4.jpg)
+![Скриншот 4](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/5.jpg)
 :::
 
 ::: buttons
-[Discord](https://discord.gg/t3HN5RY8jz) [YouTube](https://www.youtube.com/@yaderniypidrila) [GitHub](https://github.com/opiumaniac/TP_ogsr)
+[Discord](https://discord.gg/t3HN5RY8jz) [YouTube](https://www.youtube.com/@yaderniypidrila) [GitHub](https://github.com/opium-huyepium/TruePath)
 :::
 
 <span style="color: #f0a25b;">**Автор проєкту**</span> · Opiumaniac
