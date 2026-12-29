@@ -21,15 +21,15 @@ True Path
 [Discord](https://discord.gg/t3HN5RY8jz) [YouTube](https://www.youtube.com/@yaderniypidrila) [GitHub](https://github.com/opium-huyepium/TruePath)
 :::
 
-<span style="color: #f0a25b;">**Автор проекта**</span> · Opiumaniac  
-<span style="color: #f0a25b;">**Платформа**</span> · OGSR Engine  
+<span style="color: #f0a25b;">**Автор проекта**</span> · Opiumaniac
+<span style="color: #f0a25b;">**Платформа**</span> · OGSR Engine
 <span style="color: #f0a25b;">**Языки**</span> · Русский, Украинский, Английский
 
-**True Path** — Адаптация мода Истинный Путь 2.1 на OGSR Engine, улучшающий графическую и техническую часть оригинальной модификации. 
+**True Path** — Адаптация мода Истинный Путь 2.1 на OGSR Engine, улучшающий графическую и техническую часть оригинальной модификации.
 
 > [!TIP]
 > Для первого запуска загляните в раздел «Установка и запуск».
- 
+
 <details>
 <summary>Что изменилось</summary>
 
