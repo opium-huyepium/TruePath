@@ -3,18 +3,18 @@ True Path
 :::
 
 ::: card-image
-!\[Card](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/1.jpg)
+![Card](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/1.jpg)
 :::
 
 ::: cover
-!\[Cover](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/1.jpg)
+![Cover](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/1.jpg)
 :::
 
 ::: screenshots
-!\[Screenshot 1](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/1.jpg)
-!\[Screenshot 2](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/2.jpg)
-!\[Screenshot 3](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/4.jpg)
-!\[Screenshot 4](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/5.jpg)
+![Screenshot 1](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/1.jpg)
+![Screenshot 2](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/2.jpg)
+![Screenshot 3](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/4.jpg)
+![Screenshot 4](https://raw.githubusercontent.com/opium-huyepium/TruePath/refs/heads/main/screenshots/5.jpg)
 :::
 
 ::: buttons
@@ -27,14 +27,14 @@ True Path
 
 **True Path** — An adaptation of The True Path 2.1 mod to the OGSR Engine, improving the graphics and technical side of the original modification.
 
-> \[!TIP]
+> [!TIP]
 > For your first launch, see the “Installation and launch” section.
 
 <details>
 <summary>What has changed</summary>
 
-* Weather, lighting, shaders and textures updated.
-* The interface and the weapon arsenal have been reworked. Quick slots and an optional 3D PDA added.
+- Weather, lighting, shaders and textures updated.
+- The interface and the weapon arsenal have been reworked. Quick slots and an optional 3D PDA added.
 
 </details>
 
@@ -50,7 +50,7 @@ True Path
 <details>
 <summary>Download links</summary>
 
-* **OGSR Store** — the **Download** button at the bottom of the card.
+- **OGSR Store** — the **Download** button at the bottom of the card.
 
 </details>
 
@@ -60,4 +60,3 @@ True Path
 Thanks to MyxTap, the creator of The True Path 2.1, for the modification itself and for the help with the port. Special thanks to Prxphet and I-amdead for their help and mentoring in development.
 
 </details>
-
